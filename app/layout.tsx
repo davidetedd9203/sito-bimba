@@ -16,9 +16,6 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Lista Nascita | Sito Bimba",
   description: "Una lista nascita moderna e elegante per condividere i vostri desideri più cari",
-  icons: {
-    icon: "/favicon.svg",
-  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
