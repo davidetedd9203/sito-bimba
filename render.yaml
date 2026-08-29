@@ -15,7 +15,7 @@ services:
           property: connectionString
           prefix: "https://"
       - key: NEXTAUTH_SECRET
-        generateValue: true
+        value: "your-super-secret-key-change-this-in-production-12345678"
       - key: DATABASE_URL
         fromDatabase:
           name: sito-bimba-db
