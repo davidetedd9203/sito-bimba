@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { GiftCard } from "@/components/GiftCard";
 import { Gift } from "@prisma/client";
-import { Heart } from "lucide-react";
+import { Heart, Baby } from "lucide-react";
 
 export default function Home() {
   const [gifts, setGifts] = useState<Gift[]>([]);
@@ -39,11 +39,9 @@ export default function Home() {
         transition={{ duration: 0.5 }}
       >
         <div className="mb-6">
-          <img
-            src="https://images.unsplash.com/photo-1503454537688-e47f079e5194?w=200&h=200&fit=crop"
-            alt="Baby"
-            className="w-24 h-24 sm:w-32 sm:h-32 mx-auto rounded-full object-cover border-4 border-white shadow-lg"
-          />
+          <div className="w-24 h-24 sm:w-32 sm:h-32 mx-auto rounded-full bg-gradient-to-br from-rose-200 to-pink-300 border-4 border-white shadow-lg flex items-center justify-center">
+            <Baby className="w-12 h-12 sm:w-16 sm:h-16 text-white" strokeWidth={1.5} />
+          </div>
         </div>
 
         <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-2">
