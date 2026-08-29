@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "Lista Nascita | Sito Bimba",
   description: "Una lista nascita moderna e elegante per condividere i vostri desideri più cari",
   icons: {
-    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='%23faf8f6' rx='40'/><path d='M96 168c-20-15-50-40-50-68 0-18 14-32 32-32 10 0 18 4 24 12 6-8 14-12 24-12 18 0 32 14 32 32 0 28-30 53-50 68z' fill='%23d8a5b3' opacity='0.85'/></svg>",
+    icon: "/favicon.svg",
   },
 };
 
